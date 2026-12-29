@@ -1,6 +1,6 @@
 # ComfyUI-Custom-Scripts
 
-### ⚠️ While these extensions work for the most part, i'm very busy at the moment and so unable to keep on top of everything here, thanks for your patience!
+### ✅ This fork is actively maintained and kept compatible with recent ComfyUI releases, including updates for the latest frontend APIs and fixes for deprecated API warnings. Based on the original [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) project by pythongosssss.
 
 # Installation
 
