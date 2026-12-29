@@ -5,9 +5,9 @@ version = "1.2.5"
 license = { file = "LICENSE" }
 
 [project.urls]
-Repository = "https://github.com/pythongosssss/ComfyUI-Custom-Scripts"
+Repository = "https://github.com/wawtt2/ComfyUI-Custom-Scripts"
 
 [tool.comfy]
-PublisherId = "pythongosssss"
+PublisherId = "wawtt2"
 DisplayName = "ComfyUI-Custom-Scripts"
 Icon = ""

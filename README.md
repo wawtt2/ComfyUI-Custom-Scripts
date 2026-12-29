@@ -5,7 +5,7 @@
 # Installation
 
 1. Clone the repository:
-`git clone https://github.com/pythongosssss/ComfyUI-Custom-Scripts.git`  
+`git clone https://github.com/wawtt2/ComfyUI-Custom-Scripts.git`  
 to your ComfyUI `custom_nodes` directory
 
    The script will then automatically install all custom scripts and nodes.  
